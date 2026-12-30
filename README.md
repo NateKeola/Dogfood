@@ -4,6 +4,8 @@ A home for public standalone research and projects that do not have a dedicated 
 
 ## Research
 
+- [Go-to-market case studies](research/gtm/README.md): ten independently researched startup growth, sales, pricing and distribution frameworks, with evidence, risks and validation experiments.
+
 - [Agentic systems reference collection](research/agentic-systems/README.md): ByteByteGo context mining, source limits, engineering patterns and validation experiments.
 
 - [Holistic living reference collection](research/holistic-living/README.md): public-source themes with explicit evidence and review limits.
